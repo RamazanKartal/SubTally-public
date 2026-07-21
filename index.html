@@ -1,86 +1,293 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SubTally — Track every subscription in one place</title>
     <meta
       name="description"
-      content="SubTally ile aboneliklerini takip et, yenilemeleri kaçırma ve harcamalarını daha net gör."
+      content="SubTally helps you track subscriptions, never miss a renewal, and understand exactly where your money goes — with AI-powered insights on your spending."
     />
-    <title>SubTally — Aboneliklerini tek yerde takip et</title>
+    <link rel="canonical" href="https://subtally.berkutvision.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://subtally.berkutvision.com/" />
+    <meta property="og:title" content="SubTally — Track every subscription in one place" />
+    <meta
+      property="og:description"
+      content="Track subscriptions, never miss a renewal, and see exactly where your money goes."
+    />
+    <meta property="og:image" content="assets/images/screen-onboarding.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#16a34a" />
     <link rel="icon" href="assets/images/icon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main>
-      <nav class="nav" aria-label="Ana menü">
-        <a class="brand" href="#baslangic" aria-label="SubTally ana sayfa">
-          <img src="assets/images/icon.png" alt="" width="40" height="40" />
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top">
+          <img src="assets/images/icon.png" alt="SubTally app icon" width="34" height="34" />
           <span>SubTally</span>
         </a>
-        <a href="#ozellikler">Özellikler</a>
-      </nav>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#screens">Screenshots</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://subtally.berkutvision.com/">Website</a>
+          <a class="btn btn-primary" href="#get">Download</a>
+        </nav>
+      </div>
+    </header>
 
-      <section class="hero" id="baslangic">
-        <div class="hero-copy">
-          <p class="eyebrow">ABONELİK YÖNETİMİ, DAHA NET</p>
-          <h1>Her aboneliğini<br />kontrol altında tut.</h1>
-          <p class="intro">
-            SubTally; yenilemeleri, aylık harcamanı ve aboneliklerini tek, sade
-            bir yerde görmene yardımcı olur.
-          </p>
-          <div class="store-links" aria-label="İndirme bağlantıları">
-            <span class="store-link is-soon" aria-disabled="true">App Store'da yakında</span>
-            <span class="store-link is-soon" aria-disabled="true">Google Play'de yakında</span>
+    <main id="top">
+      <section class="hero">
+        <div class="wrap hero-inner">
+          <div>
+            <span class="pill">📱 Out now on iOS &amp; Android</span>
+            <h1>Every subscription,<br /><em>finally under control.</em></h1>
+            <p class="lede">
+              Netflix, Spotify, that VPN you forgot about — SubTally keeps every
+              recurring payment in one place, warns you before renewals, and
+              shows you exactly what your subscriptions really cost.
+            </p>
+            <div class="cta-row">
+              <a
+                class="btn btn-primary"
+                href="https://apps.apple.com/app/subtally-subscription-tracker/id6758290199"
+                >🍎 Download on the App Store</a
+              >
+              <a
+                class="btn btn-ghost"
+                href="https://play.google.com/store/apps/details?id=com.subtally.app"
+                >▶ Get it on Google Play</a
+              >
+            </div>
+            <p class="note">
+              Free to start. No credit card required. ·
+              <a href="https://subtally.berkutvision.com/">subtally.berkutvision.com</a>
+            </p>
           </div>
-          <p class="availability">Bağlantılar mağaza yayınıyla burada yer alacak.</p>
+
+          <div class="phones">
+            <div class="phone phone-back">
+              <img
+                src="assets/images/screen-discover.jpg"
+                alt="SubTally Discover screen showing popular subscription services"
+              />
+            </div>
+            <div class="phone phone-front">
+              <img
+                src="assets/images/screen-onboarding.jpg"
+                alt="SubTally welcome screen: smart insights for smarter spending"
+              />
+            </div>
+          </div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orb orb-one"></div>
-          <div class="orb orb-two"></div>
-          <img src="assets/images/screen-onboarding.jpg" alt="" />
+
+        <div class="strip">
+          <div class="wrap strip-inner">
+            <div><strong>All-in-one</strong><span>Every subscription in one list</span></div>
+            <div><strong>Renewal alerts</strong><span>No more surprise charges</span></div>
+            <div><strong>AI insights</strong><span>Personalised saving tips</span></div>
+            <div><strong>Multi-currency</strong><span>Track spending in your currency</span></div>
+          </div>
         </div>
       </section>
 
-      <section class="features" id="ozellikler">
-        <div class="section-heading">
-          <p class="eyebrow">HER ŞEY BİR BAKIŞTA</p>
-          <h2>Aboneliklerini unutma,<br />harcamalarını anla.</h2>
-        </div>
-        <div class="feature-grid">
-          <article>
-            <span>01</span>
-            <h3>Yenilemeleri takip et</h3>
-            <p>Yaklaşan ödeme tarihlerini gör ve sürpriz ücretlerin önüne geç.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Harcamayı netleştir</h3>
-            <p>Aylık ve yıllık abonelik maliyetlerini daha anlaşılır gör.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Daha iyi karar ver</h3>
-            <p>Aboneliklerini düzenle, gerçekten kullandıklarına odaklan.</p>
-          </article>
+      <section class="block" id="features">
+        <div class="wrap">
+          <div class="head">
+            <span class="pill">WHY SUBTALLY</span>
+            <h2>Stop leaking money to subscriptions you forgot about.</h2>
+            <p>
+              The average person pays for more subscriptions than they can name.
+              SubTally makes the whole picture obvious in a few seconds.
+            </p>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <div class="ico">📅</div>
+              <h3>Never miss a renewal</h3>
+              <p>
+                See what's charging you next and get reminded before the money
+                leaves your account — not after.
+              </p>
+            </article>
+            <article class="card">
+              <div class="ico">📊</div>
+              <h3>Know your real total</h3>
+              <p>
+                Monthly, yearly and per-category totals, calculated across
+                different billing cycles and currencies.
+              </p>
+            </article>
+            <article class="card">
+              <div class="ico">✨</div>
+              <h3>AI-powered insights</h3>
+              <p>
+                Get concrete suggestions: overlapping services, plans worth
+                switching to annual, and subscriptions you barely use.
+              </p>
+            </article>
+            <article class="card">
+              <div class="ico">🔎</div>
+              <h3>Add services in one tap</h3>
+              <p>
+                Browse a catalogue of popular services with typical prices and
+                add them without typing everything by hand.
+              </p>
+            </article>
+            <article class="card">
+              <div class="ico">🌍</div>
+              <h3>Built for everywhere</h3>
+              <p>
+                Multiple languages and currencies, so your totals make sense no
+                matter where you live.
+              </p>
+            </article>
+            <article class="card">
+              <div class="ico">🔒</div>
+              <h3>Your data stays yours</h3>
+              <p>
+                No bank login required. You decide what you track — SubTally
+                never asks for your banking credentials.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section class="screens" aria-label="SubTally ekranları">
-        <img src="assets/images/screen-discover.jpg" alt="SubTally keşfet ekranı" loading="lazy" />
-        <img src="assets/images/screen-ai-insights.jpg" alt="SubTally içgörü ekranı" loading="lazy" />
+      <section class="block showcase" id="screens">
+        <div class="wrap">
+          <div class="head">
+            <span class="pill">A LOOK INSIDE</span>
+            <h2>Simple on the surface, smart underneath.</h2>
+            <p>A few screens from the app.</p>
+          </div>
+
+          <div class="shots">
+            <figure class="shot">
+              <div class="frame">
+                <img
+                  src="assets/images/screen-onboarding.jpg"
+                  alt="Onboarding screen: smart insights for smarter spending"
+                  loading="lazy"
+                />
+              </div>
+              <h3>Get started in seconds</h3>
+              <p>A short setup, then straight to your subscriptions.</p>
+            </figure>
+            <figure class="shot">
+              <div class="frame">
+                <img
+                  src="assets/images/screen-discover.jpg"
+                  alt="Discover screen with popular subscription services and prices"
+                  loading="lazy"
+                />
+              </div>
+              <h3>Discover services</h3>
+              <p>Popular services with prices and ratings, one tap to add.</p>
+            </figure>
+            <figure class="shot">
+              <div class="frame">
+                <img
+                  src="assets/images/screen-ai-insights.jpg"
+                  alt="AI Insights screen listing personalised saving recommendations"
+                  loading="lazy"
+                />
+              </div>
+              <h3>AI Insights</h3>
+              <p>Personalised recommendations on where you can cut costs.</p>
+            </figure>
+          </div>
+        </div>
       </section>
 
-      <section class="closing">
-        <p class="eyebrow">YAKINDA</p>
-        <h2>Aboneliklerin için<br />daha sakin bir alan.</h2>
-        <p>SubTally yakında App Store ve Google Play'de.</p>
+      <section class="block" id="faq">
+        <div class="wrap">
+          <div class="head">
+            <span class="pill">FAQ</span>
+            <h2>Questions, answered.</h2>
+          </div>
+
+          <div class="faq">
+            <details open>
+              <summary>Do I have to connect my bank account?</summary>
+              <p>
+                No. SubTally never asks for banking credentials. You add the
+                subscriptions you want to track, and the app does the maths.
+              </p>
+            </details>
+            <details>
+              <summary>Does it cost anything?</summary>
+              <p>
+                You can track your subscriptions for free. Advanced AI insights
+                are part of an optional Pro plan.
+              </p>
+            </details>
+            <details>
+              <summary>Which platforms are supported?</summary>
+              <p>
+                Both. SubTally is available on the
+                <a href="https://apps.apple.com/app/subtally-subscription-tracker/id6758290199"
+                  >App Store</a
+                >
+                and
+                <a href="https://play.google.com/store/apps/details?id=com.subtally.app"
+                  >Google Play</a
+                >.
+              </p>
+            </details>
+            <details>
+              <summary>Is the AI advice financial advice?</summary>
+              <p>
+                No. AI insights are informational suggestions based on the
+                subscriptions you track — not financial advice.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="final" id="get">
+        <div class="wrap">
+          <span class="pill">GET SUBTALLY</span>
+          <h2>See where your money actually goes.</h2>
+          <p>
+            Download SubTally and get every subscription, renewal and total in one
+            place — in a couple of minutes.
+          </p>
+          <div class="cta-row">
+            <a
+              class="btn btn-primary"
+              href="https://apps.apple.com/app/subtally-subscription-tracker/id6758290199"
+              >🍎 Download on the App Store</a
+            >
+            <a
+              class="btn btn-ghost"
+              href="https://play.google.com/store/apps/details?id=com.subtally.app"
+              >▶ Get it on Google Play</a
+            >
+          </div>
+        </div>
       </section>
     </main>
 
     <footer>
-      <span>© 2026 SubTally</span>
-      <a href="mailto:support@berkutvision.com">İletişim</a>
+      <div class="foot-inner">
+        <span>© 2026 SubTally · Berkut Vision</span>
+        <nav>
+          <a href="https://subtally.berkutvision.com/">Website</a>
+          <a href="https://apps.apple.com/app/subtally-subscription-tracker/id6758290199"
+            >App Store</a
+          >
+          <a href="https://play.google.com/store/apps/details?id=com.subtally.app"
+            >Google Play</a
+          >
+          <a href="mailto:support@berkutvision.com">Support</a>
+        </nav>
+      </div>
     </footer>
   </body>
 </html>
